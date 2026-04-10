@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "dts-dom": "latest",
-    "parse-git-config": "^1.1.1",
+    "parse-git-config": "^3.0.0",
     "typescript": "^2.2.0",
     "yargs": "^4.8.1"
   },
